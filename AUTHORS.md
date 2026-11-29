@@ -1,2 +1,3 @@
 # AUTHORS 
 * Cristina
+* Mihaela
